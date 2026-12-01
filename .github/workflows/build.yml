@@ -122,7 +122,7 @@ jobs:
       - name: Package Windows installer
         run: make win
 
-      - uses: sigstore/cosign-installer@v4.1.2
+      - uses: sigstore/cosign-installer@v4.1.4
 
       # This PR build never becomes a real release, so there's nothing to
       # attach this to - it exists purely to prove the keyless sign/verify
