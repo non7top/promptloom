@@ -8,6 +8,22 @@ updates:
     commit-message:
       prefix: "deps"
       prefix-development: "deps"
+    # Major bumps stay ungrouped so each gets its own PR and test run.
+    groups:
+      production-security:
+        applies-to: security-updates
+        dependency-type: "production"
+      development-security:
+        applies-to: security-updates
+        dependency-type: "development"
+      production-minor-updates:
+        applies-to: version-updates
+        dependency-type: "production"
+        update-types: ["minor", "patch"]
+      development-minor-updates:
+        applies-to: version-updates
+        dependency-type: "development"
+        update-types: ["minor", "patch"]
 
   - package-ecosystem: "github-actions"
     directory: "/"
@@ -15,3 +31,6 @@ updates:
       interval: "monthly"
     commit-message:
       prefix: "deps"
+    groups:
+      github-actions-updates:
+        patterns: ["*"]
