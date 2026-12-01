@@ -1,5 +1,31 @@
 # Changelog
 
+## [4.7.2](https://github.com/non7top/promptloom/compare/v4.7.1...v4.7.2) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** override vulnerable minimatch 9.x and 10.x to 11.x ([c1245f2](https://github.com/non7top/promptloom/commit/c1245f2eabe9c72dc28b55ed9b856b7ec87b4be4))
+* **deps:** override vulnerable minimatch 9.x and 10.x to 11.x ([90bf222](https://github.com/non7top/promptloom/commit/90bf222fa4a7c3ac143889630722a96cc8510218))
+
+
+### Dependencies
+
+* bump @biomejs/biome from 2.6.4 to 2.6.9 ([2b43e02](https://github.com/non7top/promptloom/commit/2b43e028fad452805096308ef6e34d70abd21e03))
+* bump @types/node from 26.6.6 to 26.6.11 ([a34199e](https://github.com/non7top/promptloom/commit/a34199e0146727a1d51e10517fece2897251da62))
+* bump @vitejs/plugin-react from 6.1.2 to 6.3.0 ([f6b71a0](https://github.com/non7top/promptloom/commit/f6b71a01825eea37353b3dd9894b3032b6b6cf24))
+* bump cross-spawn from 7.0.6 to 7.1.2 ([30eab43](https://github.com/non7top/promptloom/commit/30eab433cfb55f9d10ad2d5328975e8b59efa924))
+* bump resedit from 3.1.0 to 3.1.1 ([2711d23](https://github.com/non7top/promptloom/commit/2711d23fb9ad621806bf48a2f9ecfc41aa597f54))
+* bump sigstore/cosign-installer from 4.1.2 to 4.1.4 ([b1d2568](https://github.com/non7top/promptloom/commit/b1d25682597d791f93aa8ebcfbc2c15347fe23b2))
+* bump the development-minor-updates group with 2 updates ([972b746](https://github.com/non7top/promptloom/commit/972b74653fab191568e84d8e46afe0e75c55ca0b))
+* bump vite from 8.3.5 to 8.4.0 ([ccbabfb](https://github.com/non7top/promptloom/commit/ccbabfbe72e50ba5256b0134725ac6593daedb4e))
+
+
+### Miscellaneous Chores
+
+* **dependabot:** group npm and actions updates ([9fb3f64](https://github.com/non7top/promptloom/commit/9fb3f6472922267e350f355a910f4c5cdbce5c85))
+* **dependabot:** group npm and actions updates ([87a4341](https://github.com/non7top/promptloom/commit/87a434142e2499e08ab02d383740410459456c95))
+
 ## [4.7.1](https://github.com/non7top/promptloom/compare/v4.7.0...v4.7.1) (2026-11-06)
 
 
